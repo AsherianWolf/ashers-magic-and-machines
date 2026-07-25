@@ -1,0 +1,13 @@
+name = "Asher's Magic & Machines"
+author = "Asherian Azul Wolf"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bd770881b753844b39d3ef21dbdbec8b76c70b7794daaa3d0c3541c7a30228b3"
+
+[versions]
+forge = "14.23.5.2859"
+minecraft = "1.12.2"

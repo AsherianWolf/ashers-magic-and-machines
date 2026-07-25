@@ -1,0 +1,56 @@
+# ==========================================
+# Worlds
+# ==========================================
+minecraft/saves/**
+
+# ==========================================
+# Logs & Crash Reports
+# ==========================================
+minecraft/logs/**
+minecraft/crash-reports/**
+minecraft/crafttweaker.log
+
+# ==========================================
+# Screenshots
+# ==========================================
+minecraft/screenshots/**
+
+# ==========================================
+# Player-specific settings
+# ==========================================
+minecraft/options.txt
+minecraft/optionsof.txt
+minecraft/optionsshaders.txt
+minecraft/usercache.json
+minecraft/usernamecache.json
+
+# ==========================================
+# Temporary caches
+# ==========================================
+minecraft/tv-cache/**
+minecraft/.cache/**
+minecraft/backups/**
+
+# ==========================================
+# Shader packs
+# (ignore unless you intend to distribute them)
+# ==========================================
+minecraft/shaderpacks/**
+
+# ==========================================
+# Texture packs
+# (ignore unless you intend to distribute them)
+# ==========================================
+minecraft/texturepacks/**
+
+# ==========================================
+# Xaero's player data
+# ==========================================
+minecraft/xaero/**
+minecraft/XaeroWaypoints_BACKUP240807/**
+
+# ==========================================
+# Launcher/runtime files
+# ==========================================
+minecraft/latest.log
+minecraft/debug.log
