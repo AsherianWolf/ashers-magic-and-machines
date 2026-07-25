@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "findstr"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "instance.cfg"
-hash = "37d9c3691fb30602021faf6f966c76d33416c964379e0d2fe920a54583197d42"
-
-[[files]]
 file = "minecraft/BotaniaVars.dat"
 hash = "4149befdfb394b25e4df3a258beb5cff64da28aed970b61bfadf44ee72c5ffa4"
 
@@ -11415,7 +11407,3 @@ hash = "fddfebab2ab5d8e8faf18c28aa8fca473eab0a80a79011576a5ea74f446e3f1f"
 [[files]]
 file = "minecraft/scripts/qol_recipes.zs"
 hash = "5bbbe6980598b60c5de5d57d3780f0b83793c35a091d1bde7c8e1198dbc1b128"
-
-[[files]]
-file = "mmc-pack.json"
-hash = "d939d1d6387f09a7a09e16fe40c12e5ccac9b36889d7a0e8b3e893c3e359b1e4"

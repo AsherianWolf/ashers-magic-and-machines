@@ -54,3 +54,7 @@ minecraft/XaeroWaypoints_BACKUP240807/**
 # ==========================================
 minecraft/latest.log
 minecraft/debug.log
+
+/instance.cfg
+/mmc-pack.json
+/findstr
