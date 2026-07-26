@@ -1,0 +1,8 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:third valkerie temple:T:-2564:66:830:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:Second valkerie temple:S:-1979:107:826:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:valkerie temple entrance:V:-731:133:537:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:Valkerie Queen:V:-698:134:538:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:Aether Portal:A:-48:69:514:9:false:0:gui.xaero_default:false:0:0:false

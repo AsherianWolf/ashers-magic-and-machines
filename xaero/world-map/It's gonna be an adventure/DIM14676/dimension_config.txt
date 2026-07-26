@@ -1,0 +1,2 @@
+caveModeType:1
+dimensionType:emptiness:false$0.05$256$256$false$false$false$0.25$1.0$path$DIM14676

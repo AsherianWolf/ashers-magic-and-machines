@@ -1,0 +1,38 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:Portal to emptyness:P:-13559:15:-5624:0:false:0:gui.xaero_default:false:0:0:false
+waypoint:Hidey Hole:H:210:31:367:5:false:0:gui.xaero_default:false:0:0:false
+waypoint:Bushman's base:B:-638:64:-78:10:false:0:gui.xaero_default:false:0:0:false
+waypoint:Miser's Tower:M:390:70:791:19:false:0:gui.xaero_default:false:0:0:false
+waypoint:Storage :S:-754:64:872:15:false:0:gui.xaero_default:false:0:0:false
+waypoint:Lava:L:-709:51:721:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:Escan's secret lab V.2:E:-43784:67:-46035:0:false:0:gui.xaero_default:false:0:0:false
+waypoint:Thaumatory:T:-785:69:452:1:false:0:gui.xaero_default:false:0:0:false
+waypoint:Vanilla Thaumcraft Tower:V:-800:69:430:13:false:0:gui.xaero_default:false:0:0:false
+waypoint:Observation Point:O:-312:149:552:13:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:390:79:-307:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:Big Desert:X:3253:66:2579:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:Copper mine:C:-703:55:571:10:false:0:gui.xaero_default:false:0:0:false
+waypoint:Burried Fire dragon nest:B:-660:38:848:12:false:0:gui.xaero_default:false:0:0:false
+waypoint:Tower C:C:-361:72:536:8:false:0:gui.xaero_default:false:0:0:false
+waypoint:Tower B:B:-312:72:584:8:false:0:gui.xaero_default:false:0:0:false
+waypoint:Tower A:A:-280:72:534:8:false:0:gui.xaero_default:false:0:0:false
+waypoint:End Portal:X:-519:27:2368:10:false:0:gui.xaero_default:false:0:0:false
+waypoint:Ocean Base:O:-502:63:1035:9:false:0:gui.xaero_default:false:0:0:false
+waypoint:Infusion:I:-275:83:543:13:true:0:gui.xaero_default:false:0:0:false
+waypoint:ocean monument:X:-394:63:2359:11:false:0:gui.xaero_default:false:0:0:false
+waypoint:Lightning dragon nest:L:245:7:252:5:false:0:gui.xaero_default:false:0:0:false
+waypoint:Escans Lab:E:-355:72:560:5:false:0:gui.xaero_default:false:0:0:false
+waypoint:Stone mine:S:196:20:348:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:Castle Thaumator:C:-314:72:543:13:false:0:gui.xaero_default:false:0:0:false
+waypoint:Wolves:W:-85:69:-848:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:Flux:F:837:69:3:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:-84:90:604:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:Mine Shaft:M:-24:66:506:0:false:0:gui.xaero_default:false:0:0:false
+waypoint:Old Thaumotorium:O:-21:67:532:13:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:-417:8:277:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:lava:L:-4:12:532:6:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:10:69:489:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:Dark Oak Forest:D:-115:75:266:8:false:0:gui.xaero_default:false:0:0:false
+waypoint:AE Meteore:A:-179:54:136:0:false:0:gui.xaero_default:false:0:0:false
