@@ -11005,6 +11005,10 @@ file = "mods/ReForbidden Magic-1.12.2-v1.1.1.jar"
 hash = "bd5b1e0a0768bd5b938d9659df34d769296cd54d902aebe620689ee911ae158a"
 
 [[files]]
+file = "mods/RedstoneFlux-1.12-2.1.1.1-universal.jar"
+hash = "6ff7f96d076bfaad83fb6ba92ec457b8a76391439663b0cc32a9ec5398345280"
+
+[[files]]
 file = "mods/SpartanHUDBaubles-1.12.2-1.0.0.jar"
 hash = "a96397568625dcb39061177b0cb1326c165822ed8213fdbb74724ec66968b184"
 
