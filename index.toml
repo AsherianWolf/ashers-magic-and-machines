@@ -10761,6 +10761,10 @@ file = "mods/Botania r1.10-364.4.jar"
 hash = "8962beb2c583720a83858f58bd6afc891185b50d868c712549a96b191339b52a"
 
 [[files]]
+file = "mods/BrandonsCore-1.12.2-2.4.20.162-universal.jar"
+hash = "7f26e2cad131d3cb79296b0309dbde4f361b34c7f602d9575aecff893bb04d76"
+
+[[files]]
 file = "mods/CTM-MC1.12.2-1.0.2.31.jar"
 hash = "433f441dc9c0aa75a4168df832900720ddadac1f22cc3bba4e4f25ca789b268b"
 
@@ -10779,6 +10783,14 @@ hash = "64c62f20a89939db2c03d47737c7bd371d8bd8c10ae42e2e8c63432ae89db2c7"
 [[files]]
 file = "mods/Clumps-3.1.2.jar"
 hash = "f3ce670e0087f4c6b770fd05ae5c3dfd8462f74c62397932ea72954d1c6c8df4"
+
+[[files]]
+file = "mods/CoFHCore-1.12.2-4.6.6.1-universal.jar"
+hash = "e07b0c48def9ce8cfaa4cf7a7c656bf7f7d6815f74fbcc2957dd43efa78486a9"
+
+[[files]]
+file = "mods/CoFHWorld-1.12.2-1.4.0.1-universal.jar"
+hash = "f10cd57075690ecbe52094f8af0d2a5af12f89c82b7c6eb73d3d090d74206ea0"
 
 [[files]]
 file = "mods/CodeChickenLib-1.12.2-3.2.3.358-universal.jar"
