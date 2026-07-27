@@ -10801,6 +10801,14 @@ file = "mods/DarkoHatesBounces-1.12.2-1.0.0.jar"
 hash = "2b7f4dc3aa2cb7170f945b50811164c3cbf74bece38c5036a2049affd2e577e5"
 
 [[files]]
+file = "mods/Draconic-Additions-1.12.2-1.17.0.45-universal.jar"
+hash = "65048c7bf92f64f9c80f1be0b0910aa432f0b1cd219f2b4c1a4fcc062f1407ea"
+
+[[files]]
+file = "mods/Draconic-Evolution-1.12.2-2.3.28.354-universal.jar"
+hash = "1eecdefa00056efac98ff56e25f7ed840b70e2d809c628e38c9c5b5518ff14ff"
+
+[[files]]
 file = "mods/EnderCore-1.12.2-0.5.78.jar"
 hash = "adbd309f6c8001c38c4630aa701cdc5ea59fa7ee9ffa770e21f56b160adb443c"
 
@@ -11067,6 +11075,30 @@ hash = "c08e194e567846c9f952bba70c73ae225af8cffb5b685589ae950599fc6b918e"
 [[files]]
 file = "mods/TheAetherBaubles-2.0.1.jar"
 hash = "5baeb0a7c7959dc9677d8cbb32dd763fc783c6d1be95a0423890784be5717420"
+
+[[files]]
+file = "mods/ThermalCultivation-1.12.2-0.3.6.1-universal.jar"
+hash = "d26cae12decefd72dd02d959ece758ee8261f090b4cc8fdd24b870ed148b5a24"
+
+[[files]]
+file = "mods/ThermalDynamics-1.12.2-2.5.6.1-universal.jar"
+hash = "ce3f08c8a0f36ba02fceafa47f25e80c7130727bd8e11206b37a4454d51da3b0"
+
+[[files]]
+file = "mods/ThermalExpansion-1.12.2-5.5.7.1-universal.jar"
+hash = "f1cc8aeefcda2c00235bfb5ee7f76d731325aa324e90e84d7d232d88c1e6f472"
+
+[[files]]
+file = "mods/ThermalFoundation-1.12.2-2.6.7.1-universal.jar"
+hash = "5052f3e308b3ecb6620d26c5ab0cc15c0373732086337483a19fd4447e540ab0"
+
+[[files]]
+file = "mods/ThermalInnovation-1.12.2-0.3.6.1-universal.jar"
+hash = "5c72f0db4476dab72c5c9cb68e9ef21ddb45f7b4cbedf4673d069f7d194b9886"
+
+[[files]]
+file = "mods/ThermalTinkering-1.12.2-2.0.1.jar"
+hash = "d7e32157cbbdc459f8c3c1d54d9ffec7978c5f44f178b7176eb72ae412b44fe9"
 
 [[files]]
 file = "mods/TinkerToolLeveling-1.12.2-1.1.0.jar"
