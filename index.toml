@@ -10969,6 +10969,10 @@ file = "mods/Primals-Cutter-Magnet-Patch-1.12.2-1.0.1-alpha.jar"
 hash = "202cbf17d6f5bc2d762a5791c3b4ad3cc089e81af531e8c01e70660214b89ab4"
 
 [[files]]
+file = "mods/Primals-Destructive-Toggle-1.12.2-1.0.0-alpha.jar"
+hash = "c6b3bb188457959247ff9043006366145b6891a6306bdd50e3641d9e47b8c743"
+
+[[files]]
 file = "mods/Primals-Ender-Rift-Access-Patch-1.0.0.jar"
 hash = "c4dcd0c1f80026dbac13e7316ce9dfc4cc53b664e8877886233d1bba022e6fae"
 
