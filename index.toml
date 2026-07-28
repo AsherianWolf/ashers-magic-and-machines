@@ -11317,6 +11317,10 @@ file = "mods/shapeselector-1.12.2b4.jar"
 hash = "aaebb5be69421d976d0444c87c3aa28864a5df6962f0482b4270193f8761c873"
 
 [[files]]
+file = "mods/shetiphiancore-1.12.0-3.5.9.jar"
+hash = "dc033f623cfc6d7afdaaecf5ef31dda865744f7da2fe85443ae69f204bf50d74"
+
+[[files]]
 file = "mods/spartanfire_rlcraft-1.4.0.jar"
 hash = "bf00f49e5466562ef2203d6b4cc0b19fa02f6ffaa22256ad761e0d786eefaf92"
 
