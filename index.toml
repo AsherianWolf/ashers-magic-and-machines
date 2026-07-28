@@ -10829,6 +10829,10 @@ file = "mods/EnderIO-1.12.2-5.3.72.jar"
 hash = "9b5e7756af35a191de8bc8f010c0f7c7ffc2e1e056a69ec265d1dd5ce90d19b4"
 
 [[files]]
+file = "mods/EnderStorage-1.12.2-2.4.6.137-universal.jar"
+hash = "06e2357019f4e0836bfb9202af013adc125252f610b198a7a547d4596d2934c0"
+
+[[files]]
 file = "mods/Essential_1-4-0-3_forge_1-12-2.jar"
 hash = "b7250d653e0a91c1c820d21b6c9731e341ae0b7b5d7972b4bae3229128c7d401"
 
@@ -11195,6 +11199,10 @@ hash = "d3993121fb8a11cd50b20b18bd259e9b5b11ffd57e2559415ab06ceb6751958e"
 [[files]]
 file = "mods/enchantingwiththaumcraft-1.4.jar"
 hash = "8d020fdfb7445c290bf0aeb48c770e0ce6c57411aa97d862c9b86efc78aa35f7"
+
+[[files]]
+file = "mods/endertanks-1.12.0-1.6.8.jar"
+hash = "a70e5db92e80d93f15230c0a1ec532eb0c4ed140135c0088dd204ca55b949629"
 
 [[files]]
 file = "mods/extrautils2-1.12-1.9.9.jar"
