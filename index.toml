@@ -11473,12 +11473,8 @@ file = "scripts/qol_recipes.zs"
 hash = "5bbbe6980598b60c5de5d57d3780f0b83793c35a091d1bde7c8e1198dbc1b128"
 
 [[files]]
-file = "scripts/tc_integration_cluster_smeltery.zs"
-hash = "87bff0b2e504898760bfd87fc5720e5527c5708bb5048a17d1b6cd35e135757e"
-
-[[files]]
-file = "scripts/tc_integration_cluster_smelting.zs"
-hash = "8cd2c82d318d4ec6bf51a473617d9ece5c7b10c98f0d63efd0c4c62555b90cc6"
+file = "scripts/tc_integration_cluster_smeltery_fixed.zs"
+hash = "8ced76d0555b081ebe216d62e85eb55c4021efaecc509f0bac5bfe5cafdd46c4"
 
 [[files]]
 file = "usercache.json"
