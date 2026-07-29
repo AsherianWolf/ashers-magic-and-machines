@@ -10773,10 +10773,6 @@ file = "mods/Chameleon-1.12-4.1.3.jar"
 hash = "238416f801acda67b90fba9e0e572dbd6e7631b7e64c3eb3d6226f45ae536c87"
 
 [[files]]
-file = "mods/Charm-of-Unbound-Excavation-0.1.2-alpha.jar"
-hash = "91e420a228fae9812614e93b999eb2897638e4b041378c5cb0ea7ef6b1ecb818"
-
-[[files]]
 file = "mods/ChickenChunks-1.12.2-2.4.2.74-universal.jar"
 hash = "62c3224d41e24b9ac04661e3d5240bf50b85349e43fd25e30bb2078c152d212f"
 
@@ -10963,6 +10959,10 @@ hash = "17882108e8735fbb568ab50f70c4028d5f18ed3d717ce7d9434dc2450f30f0d5"
 [[files]]
 file = "mods/Primal-Expanded-Baubles-1.12.2-1.0.0.jar"
 hash = "76f221d0e39f4f1d064ba93ec317c4e342d1eed670d86155335f28e8e6ec9b37"
+
+[[files]]
+file = "mods/Primals-Charm-of-Unbound-Excavation-0.1.3-alpha.jar"
+hash = "30ef12480cfa2edd7683e359f5d5afe39e915efeff7c2b6cb13bb1792eb65c71"
 
 [[files]]
 file = "mods/Primals-Circlet-of-Warding-0.9.1-beta.jar"
